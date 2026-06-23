@@ -1,0 +1,6 @@
+{
+  "name": "VisionCraft",
+  "description": "An AI-powered video and image editing, generation, and analysis tool using Gemini and Veo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
